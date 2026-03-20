@@ -4,7 +4,7 @@ from PIL import Image
 import tensorflow as tf
 
 # Load model
-model = tf.keras.models.load_model("model.h5")
+model = tf.keras.models.load_model("mobilenetv2_leaf.h5")
 
 # Title
 st.title("🌿 Medicinal Leaves Identification")
